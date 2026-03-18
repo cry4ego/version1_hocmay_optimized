@@ -1,0 +1,47 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files (nặng)
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.joblib
+
+# Dataset lớn (bỏ comment nếu cần)
+# data/
+# *.csv
+# *.xlsx
+
+# Logs & output
+logs/
+*.log
+runs/
+
+# IDE
+.vscode/
+.idea/
+# Model PhoBERT nặng
+outputs/hf_cache/
+outputs/models/phobert/best_model.pt
+*.safetensors
+*.bin
+*.pt
+*.pth
+# Feature files nặng
+outputs/features/
+outputs/models/
+outputs/hf_cache/

@@ -1,0 +1,2 @@
+﻿Model,Accuracy,F1-macro,F1-weighted,F1-Negative,F1-Neutral,F1-Positive
+"KNN Optimized (k=5,cosine,distance,SMOTE)",0.8054,0.6649,0.8234,0.8387,0.29,0.866
